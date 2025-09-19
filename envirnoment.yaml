@@ -1,0 +1,15 @@
+name: nextflow_metagenome
+channels:
+   - conda-forge
+   - bioconda
+   - defaults
+dependencies:
+  - python>=2.7
+  - python>=23.10.0
+  -kneaddata=0.7.4
+  -trimmomatic=0.40
+  -bowtie2=2.3.5.1
+  -megahit=1.2.9
+  -samtools=1.21
+  -metabat2=2.18
+  -checkm-genome=1.0.18
